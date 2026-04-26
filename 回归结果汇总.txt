@@ -1,0 +1,101 @@
+===== 基准模型（双向固定效应）=====
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                新质生产力指数   R-squared:                        0.2229
+Estimator:                   PanelOLS   R-squared (Between):              0.1101
+No. Observations:                 155   R-squared (Within):               0.2858
+Date:                Sun, Apr 26 2026   R-squared (Overall):              0.1133
+Time:                        11:06:46   Log-likelihood                    498.20
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      34.131
+Entities:                          31   P-value                           0.0000
+Avg Obs:                       5.0000   Distribution:                   F(1,119)
+Min Obs:                       5.0000                                           
+Max Obs:                       5.0000   F-statistic (robust):             5.3791
+                                        P-value                           0.0221
+Time periods:                       5   Distribution:                   F(1,119)
+Avg Obs:                       31.000                                           
+Min Obs:                       31.000                                           
+Max Obs:                       31.000                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const          0.2496     0.0045     56.087     0.0000      0.2408      0.2584
+AI发展指数         0.0772     0.0333     2.3193     0.0221      0.0113      0.1431
+==============================================================================
+
+F-test for Poolability: 499.06
+P-value: 0.0000
+Distribution: F(34,119)
+
+Included effects: Entity, Time
+
+===== 滞后一期模型 =====
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                新质生产力指数   R-squared:                        0.1812
+Estimator:                   PanelOLS   R-squared (Between):              0.0754
+No. Observations:                 124   R-squared (Within):               0.2620
+Date:                Sun, Apr 26 2026   R-squared (Overall):              0.0773
+Time:                        11:06:46   Log-likelihood                    427.19
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      19.695
+Entities:                          31   P-value                           0.0000
+Avg Obs:                       4.0000   Distribution:                    F(1,89)
+Min Obs:                       4.0000                                           
+Max Obs:                       4.0000   F-statistic (robust):             3.0240
+                                        P-value                           0.0855
+Time periods:                       4   Distribution:                    F(1,89)
+Avg Obs:                       31.000                                           
+Min Obs:                       31.000                                           
+Max Obs:                       31.000                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const          0.2606     0.0041     62.895     0.0000      0.2524      0.2689
+AI_lag1        0.0607     0.0349     1.7390     0.0855     -0.0087      0.1301
+==============================================================================
+
+F-test for Poolability: 655.07
+P-value: 0.0000
+Distribution: F(33,89)
+
+Included effects: Entity, Time
+
+===== 剔除直辖市模型 =====
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                新质生产力指数   R-squared:                        0.3958
+Estimator:                   PanelOLS   R-squared (Between):              0.1748
+No. Observations:                 135   R-squared (Within):               0.4008
+Date:                Sun, Apr 26 2026   R-squared (Overall):              0.1787
+Time:                        11:06:46   Log-likelihood                    445.00
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      67.483
+Entities:                          27   P-value                           0.0000
+Avg Obs:                       5.0000   Distribution:                   F(1,103)
+Min Obs:                       5.0000                                           
+Max Obs:                       5.0000   F-statistic (robust):             11.255
+                                        P-value                           0.0011
+Time periods:                       5   Distribution:                   F(1,103)
+Avg Obs:                       27.000                                           
+Min Obs:                       27.000                                           
+Max Obs:                       27.000                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const          0.2419     0.0044     54.806     0.0000      0.2332      0.2507
+AI发展指数         0.1368     0.0408     3.3549     0.0011      0.0559      0.2177
+==============================================================================
+
+F-test for Poolability: 293.63
+P-value: 0.0000
+Distribution: F(30,103)
+
+Included effects: Entity, Time
